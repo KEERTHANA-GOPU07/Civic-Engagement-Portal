@@ -1,4 +1,4 @@
-Civic Engagement Portal
+## Civic Engagement Portal
 A web-based platform that connects citizens and government authorities to report, track, and manage civic issues efficiently.
 
 📌 About the Project
@@ -79,6 +79,7 @@ Admin Dashboard	Manage civic complaints
 Analytics	View issue statistics
 Photo View	View complaint images
 Contact	Contact information
+
 
 🎯 Objective
 To improve citizen participation in local governance by providing a simple and accessible platform for reporting and tracking civic issues.
